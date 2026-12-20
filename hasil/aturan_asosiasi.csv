@@ -1,0 +1,757 @@
+antecedent,consequent,support,confidence,lift
+Skipping,"Game, Kerja_PartTime",0.0595,0.596,10.015
+"Game, Kerja_PartTime",Skipping,0.0595,1.0,10.015
+Skipping,"Game, Kerja_PartTime, Kuliah",0.0595,0.596,10.015
+"Game, Kerja_PartTime","Kuliah, Skipping",0.0595,1.0,10.015
+"Kuliah, Skipping","Game, Kerja_PartTime",0.0595,0.596,10.015
+"Game, Kerja_PartTime, Kuliah",Skipping,0.0595,1.0,10.015
+Skipping,"Kerja_PartTime, Nongkrong",0.0595,0.596,10.015
+"Kerja_PartTime, Nongkrong",Skipping,0.0595,1.0,10.015
+Skipping,"Game, Kerja_PartTime, Nongkrong",0.0595,0.596,10.015
+"Game, Kerja_PartTime","Nongkrong, Skipping",0.0595,1.0,10.015
+"Game, Skipping","Kerja_PartTime, Nongkrong",0.0595,0.596,10.015
+"Kerja_PartTime, Nongkrong","Game, Skipping",0.0595,1.0,10.015
+"Nongkrong, Skipping","Game, Kerja_PartTime",0.0595,0.596,10.015
+"Game, Kerja_PartTime, Nongkrong",Skipping,0.0595,1.0,10.015
+Skipping,"Kerja_PartTime, Kuliah, Nongkrong",0.0595,0.596,10.015
+"Kerja_PartTime, Nongkrong","Kuliah, Skipping",0.0595,1.0,10.015
+"Kuliah, Skipping","Kerja_PartTime, Nongkrong",0.0595,0.596,10.015
+"Kerja_PartTime, Kuliah, Nongkrong",Skipping,0.0595,1.0,10.015
+Skipping,"Game, Kerja_PartTime, Kuliah, Nongkrong",0.0595,0.596,10.015
+"Game, Kerja_PartTime","Kuliah, Nongkrong, Skipping",0.0595,1.0,10.015
+"Game, Skipping","Kerja_PartTime, Kuliah, Nongkrong",0.0595,0.596,10.015
+"Kerja_PartTime, Nongkrong","Game, Kuliah, Skipping",0.0595,1.0,10.015
+"Kuliah, Skipping","Game, Kerja_PartTime, Nongkrong",0.0595,0.596,10.015
+"Nongkrong, Skipping","Game, Kerja_PartTime, Kuliah",0.0595,0.596,10.015
+"Game, Kerja_PartTime, Kuliah","Nongkrong, Skipping",0.0595,1.0,10.015
+"Game, Kerja_PartTime, Nongkrong","Kuliah, Skipping",0.0595,1.0,10.015
+"Game, Kuliah, Skipping","Kerja_PartTime, Nongkrong",0.0595,0.596,10.015
+"Kerja_PartTime, Kuliah, Nongkrong","Game, Skipping",0.0595,1.0,10.015
+"Kuliah, Nongkrong, Skipping","Game, Kerja_PartTime",0.0595,0.596,10.015
+"Game, Kerja_PartTime, Kuliah, Nongkrong",Skipping,0.0595,1.0,10.015
+"Game, Perpustakaan","Belajar_Kelompok, Nongkrong",0.0508,1.0,5.309
+"Game, Perpustakaan","Belajar_Kelompok, Kuliah, Nongkrong",0.0508,1.0,5.309
+"Game, Kuliah, Perpustakaan","Belajar_Kelompok, Nongkrong",0.0508,1.0,5.309
+"Game, Perpustakaan","Belajar_Kelompok, Nongkrong, Olahraga",0.0508,1.0,5.309
+"Game, Olahraga, Perpustakaan","Belajar_Kelompok, Nongkrong",0.0508,1.0,5.309
+"Game, Perpustakaan","Belajar_Kelompok, Kuliah, Nongkrong, Olahraga",0.0508,1.0,5.309
+"Game, Kuliah, Perpustakaan","Belajar_Kelompok, Nongkrong, Olahraga",0.0508,1.0,5.309
+"Game, Olahraga, Perpustakaan","Belajar_Kelompok, Kuliah, Nongkrong",0.0508,1.0,5.309
+"Game, Kuliah, Olahraga, Perpustakaan","Belajar_Kelompok, Nongkrong",0.0508,1.0,5.309
+"Kerja_PartTime, Olahraga","Belajar_Kelompok, Organisasi",0.0884,1.0,4.274
+"Kerja_PartTime, Olahraga","Belajar_Kelompok, Kuliah, Organisasi",0.0884,1.0,4.274
+"Kerja_PartTime, Kuliah, Olahraga","Belajar_Kelompok, Organisasi",0.0884,1.0,4.274
+"Kerja_PartTime, Perpustakaan","Belajar_Kelompok, Organisasi",0.0884,1.0,4.274
+"Kerja_PartTime, Perpustakaan","Belajar_Kelompok, Kuliah, Organisasi",0.0884,1.0,4.274
+"Kerja_PartTime, Kuliah, Perpustakaan","Belajar_Kelompok, Organisasi",0.0884,1.0,4.274
+"Kerja_PartTime, Olahraga","Belajar_Kelompok, Organisasi, Perpustakaan",0.0884,1.0,4.274
+"Kerja_PartTime, Perpustakaan","Belajar_Kelompok, Olahraga, Organisasi",0.0884,1.0,4.274
+"Kerja_PartTime, Olahraga, Perpustakaan","Belajar_Kelompok, Organisasi",0.0884,1.0,4.274
+"Kerja_PartTime, Olahraga","Belajar_Kelompok, Kuliah, Organisasi, Perpustakaan",0.0884,1.0,4.274
+"Kerja_PartTime, Perpustakaan","Belajar_Kelompok, Kuliah, Olahraga, Organisasi",0.0884,1.0,4.274
+"Kerja_PartTime, Kuliah, Olahraga","Belajar_Kelompok, Organisasi, Perpustakaan",0.0884,1.0,4.274
+"Kerja_PartTime, Kuliah, Perpustakaan","Belajar_Kelompok, Olahraga, Organisasi",0.0884,1.0,4.274
+"Kerja_PartTime, Olahraga, Perpustakaan","Belajar_Kelompok, Kuliah, Organisasi",0.0884,1.0,4.274
+"Kerja_PartTime, Kuliah, Olahraga, Perpustakaan","Belajar_Kelompok, Organisasi",0.0884,1.0,4.274
+Skipping,Kerja_PartTime,0.0595,0.596,4.029
+"Game, Skipping",Kerja_PartTime,0.0595,0.596,4.029
+Skipping,"Kerja_PartTime, Kuliah",0.0595,0.596,4.029
+"Kuliah, Skipping",Kerja_PartTime,0.0595,0.596,4.029
+"Game, Skipping","Kerja_PartTime, Kuliah",0.0595,0.596,4.029
+"Game, Kuliah, Skipping",Kerja_PartTime,0.0595,0.596,4.029
+"Nongkrong, Skipping",Kerja_PartTime,0.0595,0.596,4.029
+"Game, Nongkrong, Skipping",Kerja_PartTime,0.0595,0.596,4.029
+"Nongkrong, Skipping","Kerja_PartTime, Kuliah",0.0595,0.596,4.029
+"Kuliah, Nongkrong, Skipping",Kerja_PartTime,0.0595,0.596,4.029
+"Game, Nongkrong, Skipping","Kerja_PartTime, Kuliah",0.0595,0.596,4.029
+"Game, Kuliah, Nongkrong, Skipping",Kerja_PartTime,0.0595,0.596,4.029
+"Belajar_Kelompok, Game","Nongkrong, Perpustakaan",0.0508,0.505,3.643
+"Belajar_Kelompok, Game","Kuliah, Nongkrong, Perpustakaan",0.0508,0.505,3.643
+"Belajar_Kelompok, Game, Kuliah","Nongkrong, Perpustakaan",0.0508,0.505,3.643
+"Belajar_Kelompok, Game","Nongkrong, Olahraga, Perpustakaan",0.0508,0.505,3.643
+"Belajar_Kelompok, Game, Olahraga","Nongkrong, Perpustakaan",0.0508,0.505,3.643
+"Belajar_Kelompok, Game","Kuliah, Nongkrong, Olahraga, Perpustakaan",0.0508,0.505,3.643
+"Belajar_Kelompok, Game, Kuliah","Nongkrong, Olahraga, Perpustakaan",0.0508,0.505,3.643
+"Belajar_Kelompok, Game, Olahraga","Kuliah, Nongkrong, Perpustakaan",0.0508,0.505,3.643
+"Belajar_Kelompok, Game, Kuliah, Olahraga","Nongkrong, Perpustakaan",0.0508,0.505,3.643
+"Belajar_Kelompok, Kerja_PartTime","Organisasi, Perpustakaan",0.0884,1.0,3.513
+"Belajar_Kelompok, Kerja_PartTime","Kuliah, Organisasi, Perpustakaan",0.0884,1.0,3.513
+"Belajar_Kelompok, Kerja_PartTime, Kuliah","Organisasi, Perpustakaan",0.0884,1.0,3.513
+"Kerja_PartTime, Olahraga","Organisasi, Perpustakaan",0.0884,1.0,3.513
+"Belajar_Kelompok, Kerja_PartTime","Olahraga, Organisasi, Perpustakaan",0.0884,1.0,3.513
+"Belajar_Kelompok, Kerja_PartTime, Olahraga","Organisasi, Perpustakaan",0.0884,1.0,3.513
+"Kerja_PartTime, Olahraga","Kuliah, Organisasi, Perpustakaan",0.0884,1.0,3.513
+"Kerja_PartTime, Kuliah, Olahraga","Organisasi, Perpustakaan",0.0884,1.0,3.513
+"Belajar_Kelompok, Kerja_PartTime","Kuliah, Olahraga, Organisasi, Perpustakaan",0.0884,1.0,3.513
+"Belajar_Kelompok, Kerja_PartTime, Kuliah","Olahraga, Organisasi, Perpustakaan",0.0884,1.0,3.513
+"Belajar_Kelompok, Kerja_PartTime, Olahraga","Kuliah, Organisasi, Perpustakaan",0.0884,1.0,3.513
+"Belajar_Kelompok, Kerja_PartTime, Kuliah, Olahraga","Organisasi, Perpustakaan",0.0884,1.0,3.513
+"Belajar_Kelompok, Nongkrong","Game, Olahraga",0.1006,0.534,3.494
+"Game, Olahraga","Belajar_Kelompok, Nongkrong",0.1006,0.658,3.494
+"Belajar_Kelompok, Nongkrong","Game, Kuliah, Olahraga",0.1006,0.534,3.494
+"Game, Olahraga","Belajar_Kelompok, Kuliah, Nongkrong",0.1006,0.658,3.494
+"Belajar_Kelompok, Kuliah, Nongkrong","Game, Olahraga",0.1006,0.534,3.494
+"Game, Kuliah, Olahraga","Belajar_Kelompok, Nongkrong",0.1006,0.658,3.494
+"Game, Perpustakaan","Nongkrong, Olahraga",0.0508,1.0,2.931
+"Belajar_Kelompok, Game, Perpustakaan","Nongkrong, Olahraga",0.0508,1.0,2.931
+"Game, Perpustakaan","Kuliah, Nongkrong, Olahraga",0.0508,1.0,2.931
+"Game, Kuliah, Perpustakaan","Nongkrong, Olahraga",0.0508,1.0,2.931
+"Belajar_Kelompok, Game, Perpustakaan","Kuliah, Nongkrong, Olahraga",0.0508,1.0,2.931
+"Belajar_Kelompok, Game, Kuliah, Perpustakaan","Nongkrong, Olahraga",0.0508,1.0,2.931
+"Belajar_Kelompok, Game","Nongkrong, Olahraga",0.1006,1.0,2.931
+"Belajar_Kelompok, Game","Kuliah, Nongkrong, Olahraga",0.1006,1.0,2.931
+"Belajar_Kelompok, Game, Kuliah","Nongkrong, Olahraga",0.1006,1.0,2.931
+"Kerja_PartTime, Skipping",Game,0.0595,1.0,2.806
+"Kerja_PartTime, Skipping","Game, Kuliah",0.0595,1.0,2.806
+"Kerja_PartTime, Kuliah, Skipping",Game,0.0595,1.0,2.806
+"Kerja_PartTime, Skipping","Game, Nongkrong",0.0595,1.0,2.806
+"Kerja_PartTime, Nongkrong, Skipping",Game,0.0595,1.0,2.806
+"Kerja_PartTime, Skipping","Game, Kuliah, Nongkrong",0.0595,1.0,2.806
+"Kerja_PartTime, Kuliah, Skipping","Game, Nongkrong",0.0595,1.0,2.806
+"Kerja_PartTime, Nongkrong, Skipping","Game, Kuliah",0.0595,1.0,2.806
+"Kerja_PartTime, Kuliah, Nongkrong, Skipping",Game,0.0595,1.0,2.806
+Skipping,Game,0.0998,1.0,2.806
+Skipping,"Game, Kuliah",0.0998,1.0,2.806
+"Kuliah, Skipping",Game,0.0998,1.0,2.806
+Skipping,"Game, Nongkrong",0.0998,1.0,2.806
+"Nongkrong, Skipping",Game,0.0998,1.0,2.806
+Skipping,"Game, Kuliah, Nongkrong",0.0998,1.0,2.806
+"Kuliah, Skipping","Game, Nongkrong",0.0998,1.0,2.806
+"Nongkrong, Skipping","Game, Kuliah",0.0998,1.0,2.806
+"Kuliah, Nongkrong, Skipping",Game,0.0998,1.0,2.806
+"Kerja_PartTime, Nongkrong",Game,0.0595,1.0,2.806
+"Kerja_PartTime, Nongkrong","Game, Kuliah",0.0595,1.0,2.806
+"Kerja_PartTime, Kuliah, Nongkrong",Game,0.0595,1.0,2.806
+"Nongkrong, Perpustakaan","Belajar_Kelompok, Organisasi",0.0877,0.633,2.707
+"Nongkrong, Perpustakaan","Belajar_Kelompok, Kuliah, Organisasi",0.0877,0.633,2.707
+"Kuliah, Nongkrong, Perpustakaan","Belajar_Kelompok, Organisasi",0.0877,0.633,2.707
+"Nongkrong, Perpustakaan","Belajar_Kelompok, Olahraga, Organisasi",0.0877,0.633,2.707
+"Nongkrong, Olahraga, Perpustakaan","Belajar_Kelompok, Organisasi",0.0877,0.633,2.707
+"Nongkrong, Perpustakaan","Belajar_Kelompok, Kuliah, Olahraga, Organisasi",0.0877,0.633,2.707
+"Kuliah, Nongkrong, Perpustakaan","Belajar_Kelompok, Olahraga, Organisasi",0.0877,0.633,2.707
+"Nongkrong, Olahraga, Perpustakaan","Belajar_Kelompok, Kuliah, Organisasi",0.0877,0.633,2.707
+"Kuliah, Nongkrong, Olahraga, Perpustakaan","Belajar_Kelompok, Organisasi",0.0877,0.633,2.707
+"Belajar_Kelompok, Kerja_PartTime",Organisasi,0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime","Kuliah, Organisasi",0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime, Kuliah",Organisasi,0.0884,1.0,2.619
+"Kerja_PartTime, Olahraga",Organisasi,0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime","Olahraga, Organisasi",0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime, Olahraga",Organisasi,0.0884,1.0,2.619
+"Kerja_PartTime, Olahraga","Kuliah, Organisasi",0.0884,1.0,2.619
+"Kerja_PartTime, Kuliah, Olahraga",Organisasi,0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime","Kuliah, Olahraga, Organisasi",0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime, Kuliah","Olahraga, Organisasi",0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime, Olahraga","Kuliah, Organisasi",0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime, Kuliah, Olahraga",Organisasi,0.0884,1.0,2.619
+"Kerja_PartTime, Perpustakaan",Organisasi,0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime, Perpustakaan",Organisasi,0.0884,1.0,2.619
+"Kerja_PartTime, Perpustakaan","Kuliah, Organisasi",0.0884,1.0,2.619
+"Kerja_PartTime, Kuliah, Perpustakaan",Organisasi,0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime, Perpustakaan","Kuliah, Organisasi",0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime, Kuliah, Perpustakaan",Organisasi,0.0884,1.0,2.619
+"Kerja_PartTime, Perpustakaan","Olahraga, Organisasi",0.0884,1.0,2.619
+"Kerja_PartTime, Olahraga, Perpustakaan",Organisasi,0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime, Perpustakaan","Olahraga, Organisasi",0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime, Olahraga, Perpustakaan",Organisasi,0.0884,1.0,2.619
+"Kerja_PartTime, Perpustakaan","Kuliah, Olahraga, Organisasi",0.0884,1.0,2.619
+"Kerja_PartTime, Kuliah, Perpustakaan","Olahraga, Organisasi",0.0884,1.0,2.619
+"Kerja_PartTime, Olahraga, Perpustakaan","Kuliah, Organisasi",0.0884,1.0,2.619
+"Kerja_PartTime, Kuliah, Olahraga, Perpustakaan",Organisasi,0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime, Perpustakaan","Kuliah, Olahraga, Organisasi",0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime, Kuliah, Perpustakaan","Olahraga, Organisasi",0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime, Olahraga, Perpustakaan","Kuliah, Organisasi",0.0884,1.0,2.619
+"Belajar_Kelompok, Kerja_PartTime, Kuliah, Olahraga, Perpustakaan",Organisasi,0.0884,1.0,2.619
+"Kerja_PartTime, Organisasi","Belajar_Kelompok, Olahraga, Perpustakaan",0.0884,1.0,2.592
+"Kerja_PartTime, Organisasi","Belajar_Kelompok, Kuliah, Olahraga, Perpustakaan",0.0884,1.0,2.592
+"Kerja_PartTime, Kuliah, Organisasi","Belajar_Kelompok, Olahraga, Perpustakaan",0.0884,1.0,2.592
+"Nongkrong, Organisasi","Belajar_Kelompok, Olahraga, Perpustakaan",0.0877,1.0,2.592
+"Nongkrong, Organisasi","Belajar_Kelompok, Kuliah, Olahraga, Perpustakaan",0.0877,1.0,2.592
+"Kuliah, Nongkrong, Organisasi","Belajar_Kelompok, Olahraga, Perpustakaan",0.0877,1.0,2.592
+Kerja_PartTime,"Belajar_Kelompok, Organisasi",0.0884,0.598,2.555
+Kerja_PartTime,"Belajar_Kelompok, Kuliah, Organisasi",0.0884,0.598,2.555
+"Kerja_PartTime, Kuliah","Belajar_Kelompok, Organisasi",0.0884,0.598,2.555
+Kerja_PartTime,"Belajar_Kelompok, Olahraga, Organisasi",0.0884,0.598,2.555
+Kerja_PartTime,"Belajar_Kelompok, Kuliah, Olahraga, Organisasi",0.0884,0.598,2.555
+"Kerja_PartTime, Kuliah","Belajar_Kelompok, Olahraga, Organisasi",0.0884,0.598,2.555
+Kerja_PartTime,"Belajar_Kelompok, Organisasi, Perpustakaan",0.0884,0.598,2.555
+Kerja_PartTime,"Belajar_Kelompok, Kuliah, Organisasi, Perpustakaan",0.0884,0.598,2.555
+"Kerja_PartTime, Kuliah","Belajar_Kelompok, Organisasi, Perpustakaan",0.0884,0.598,2.555
+Kerja_PartTime,"Belajar_Kelompok, Olahraga, Organisasi, Perpustakaan",0.0884,0.598,2.555
+Kerja_PartTime,"Belajar_Kelompok, Kuliah, Olahraga, Organisasi, Perpustakaan",0.0884,0.598,2.555
+"Kerja_PartTime, Kuliah","Belajar_Kelompok, Olahraga, Organisasi, Perpustakaan",0.0884,0.598,2.555
+"Kerja_PartTime, Organisasi","Belajar_Kelompok, Olahraga",0.0884,1.0,2.295
+"Kerja_PartTime, Organisasi","Belajar_Kelompok, Kuliah, Olahraga",0.0884,1.0,2.295
+"Kerja_PartTime, Kuliah, Organisasi","Belajar_Kelompok, Olahraga",0.0884,1.0,2.295
+"Kerja_PartTime, Perpustakaan","Belajar_Kelompok, Olahraga",0.0884,1.0,2.295
+"Kerja_PartTime, Perpustakaan","Belajar_Kelompok, Kuliah, Olahraga",0.0884,1.0,2.295
+"Kerja_PartTime, Kuliah, Perpustakaan","Belajar_Kelompok, Olahraga",0.0884,1.0,2.295
+"Kerja_PartTime, Organisasi, Perpustakaan","Belajar_Kelompok, Olahraga",0.0884,1.0,2.295
+"Kerja_PartTime, Organisasi, Perpustakaan","Belajar_Kelompok, Kuliah, Olahraga",0.0884,1.0,2.295
+"Kerja_PartTime, Kuliah, Organisasi, Perpustakaan","Belajar_Kelompok, Olahraga",0.0884,1.0,2.295
+"Game, Perpustakaan","Belajar_Kelompok, Olahraga",0.0508,1.0,2.295
+"Game, Perpustakaan","Belajar_Kelompok, Kuliah, Olahraga",0.0508,1.0,2.295
+"Game, Kuliah, Perpustakaan","Belajar_Kelompok, Olahraga",0.0508,1.0,2.295
+"Game, Nongkrong, Perpustakaan","Belajar_Kelompok, Olahraga",0.0508,1.0,2.295
+"Game, Nongkrong, Perpustakaan","Belajar_Kelompok, Kuliah, Olahraga",0.0508,1.0,2.295
+"Game, Kuliah, Nongkrong, Perpustakaan","Belajar_Kelompok, Olahraga",0.0508,1.0,2.295
+"Nongkrong, Organisasi","Belajar_Kelompok, Olahraga",0.0877,1.0,2.295
+"Nongkrong, Organisasi","Belajar_Kelompok, Kuliah, Olahraga",0.0877,1.0,2.295
+"Kuliah, Nongkrong, Organisasi","Belajar_Kelompok, Olahraga",0.0877,1.0,2.295
+"Nongkrong, Organisasi, Perpustakaan","Belajar_Kelompok, Olahraga",0.0877,1.0,2.295
+"Nongkrong, Organisasi, Perpustakaan","Belajar_Kelompok, Kuliah, Olahraga",0.0877,1.0,2.295
+"Kuliah, Nongkrong, Organisasi, Perpustakaan","Belajar_Kelompok, Olahraga",0.0877,1.0,2.295
+"Nongkrong, Perpustakaan","Belajar_Kelompok, Olahraga",0.1385,1.0,2.295
+"Nongkrong, Perpustakaan","Belajar_Kelompok, Kuliah, Olahraga",0.1385,1.0,2.295
+"Kuliah, Nongkrong, Perpustakaan","Belajar_Kelompok, Olahraga",0.1385,1.0,2.295
+"Belajar_Kelompok, Kerja_PartTime","Olahraga, Perpustakaan",0.0884,1.0,2.291
+"Belajar_Kelompok, Kerja_PartTime","Kuliah, Olahraga, Perpustakaan",0.0884,1.0,2.291
+"Belajar_Kelompok, Kerja_PartTime, Kuliah","Olahraga, Perpustakaan",0.0884,1.0,2.291
+"Kerja_PartTime, Organisasi","Olahraga, Perpustakaan",0.0884,1.0,2.291
+"Belajar_Kelompok, Kerja_PartTime, Organisasi","Olahraga, Perpustakaan",0.0884,1.0,2.291
+"Kerja_PartTime, Organisasi","Kuliah, Olahraga, Perpustakaan",0.0884,1.0,2.291
+"Kerja_PartTime, Kuliah, Organisasi","Olahraga, Perpustakaan",0.0884,1.0,2.291
+"Belajar_Kelompok, Kerja_PartTime, Organisasi","Kuliah, Olahraga, Perpustakaan",0.0884,1.0,2.291
+"Belajar_Kelompok, Kerja_PartTime, Kuliah, Organisasi","Olahraga, Perpustakaan",0.0884,1.0,2.291
+"Nongkrong, Organisasi","Olahraga, Perpustakaan",0.0877,1.0,2.291
+"Belajar_Kelompok, Nongkrong, Organisasi","Olahraga, Perpustakaan",0.0877,1.0,2.291
+"Nongkrong, Organisasi","Kuliah, Olahraga, Perpustakaan",0.0877,1.0,2.291
+"Kuliah, Nongkrong, Organisasi","Olahraga, Perpustakaan",0.0877,1.0,2.291
+"Belajar_Kelompok, Nongkrong, Organisasi","Kuliah, Olahraga, Perpustakaan",0.0877,1.0,2.291
+"Belajar_Kelompok, Kuliah, Nongkrong, Organisasi","Olahraga, Perpustakaan",0.0877,1.0,2.291
+"Belajar_Kelompok, Organisasi","Olahraga, Perpustakaan",0.234,1.0,2.291
+"Olahraga, Perpustakaan","Belajar_Kelompok, Organisasi",0.234,0.536,2.291
+"Belajar_Kelompok, Organisasi","Kuliah, Olahraga, Perpustakaan",0.234,1.0,2.291
+"Olahraga, Perpustakaan","Belajar_Kelompok, Kuliah, Organisasi",0.234,0.536,2.291
+"Belajar_Kelompok, Kuliah, Organisasi","Olahraga, Perpustakaan",0.234,1.0,2.291
+"Kuliah, Olahraga, Perpustakaan","Belajar_Kelompok, Organisasi",0.234,0.536,2.291
+"Kerja_PartTime, Olahraga","Belajar_Kelompok, Perpustakaan",0.0884,1.0,2.242
+"Kerja_PartTime, Olahraga","Belajar_Kelompok, Kuliah, Perpustakaan",0.0884,1.0,2.242
+"Kerja_PartTime, Kuliah, Olahraga","Belajar_Kelompok, Perpustakaan",0.0884,1.0,2.242
+"Kerja_PartTime, Organisasi","Belajar_Kelompok, Perpustakaan",0.0884,1.0,2.242
+"Kerja_PartTime, Organisasi","Belajar_Kelompok, Kuliah, Perpustakaan",0.0884,1.0,2.242
+"Kerja_PartTime, Kuliah, Organisasi","Belajar_Kelompok, Perpustakaan",0.0884,1.0,2.242
+"Kerja_PartTime, Olahraga, Organisasi","Belajar_Kelompok, Perpustakaan",0.0884,1.0,2.242
+"Kerja_PartTime, Olahraga, Organisasi","Belajar_Kelompok, Kuliah, Perpustakaan",0.0884,1.0,2.242
+"Kerja_PartTime, Kuliah, Olahraga, Organisasi","Belajar_Kelompok, Perpustakaan",0.0884,1.0,2.242
+"Nongkrong, Organisasi","Belajar_Kelompok, Perpustakaan",0.0877,1.0,2.242
+"Nongkrong, Organisasi","Belajar_Kelompok, Kuliah, Perpustakaan",0.0877,1.0,2.242
+"Kuliah, Nongkrong, Organisasi","Belajar_Kelompok, Perpustakaan",0.0877,1.0,2.242
+"Nongkrong, Olahraga, Organisasi","Belajar_Kelompok, Perpustakaan",0.0877,1.0,2.242
+"Nongkrong, Olahraga, Organisasi","Belajar_Kelompok, Kuliah, Perpustakaan",0.0877,1.0,2.242
+"Kuliah, Nongkrong, Olahraga, Organisasi","Belajar_Kelompok, Perpustakaan",0.0877,1.0,2.242
+Kerja_PartTime,"Organisasi, Perpustakaan",0.0884,0.598,2.1
+Kerja_PartTime,"Kuliah, Organisasi, Perpustakaan",0.0884,0.598,2.1
+"Kerja_PartTime, Kuliah","Organisasi, Perpustakaan",0.0884,0.598,2.1
+Kerja_PartTime,"Olahraga, Organisasi, Perpustakaan",0.0884,0.598,2.1
+Kerja_PartTime,"Kuliah, Olahraga, Organisasi, Perpustakaan",0.0884,0.598,2.1
+"Kerja_PartTime, Kuliah","Olahraga, Organisasi, Perpustakaan",0.0884,0.598,2.1
+"Kerja_PartTime, Olahraga",Belajar_Kelompok,0.0884,1.0,2.017
+"Kerja_PartTime, Olahraga","Belajar_Kelompok, Kuliah",0.0884,1.0,2.017
+"Kerja_PartTime, Kuliah, Olahraga",Belajar_Kelompok,0.0884,1.0,2.017
+"Kerja_PartTime, Organisasi",Belajar_Kelompok,0.0884,1.0,2.017
+"Kerja_PartTime, Organisasi","Belajar_Kelompok, Kuliah",0.0884,1.0,2.017
+"Kerja_PartTime, Kuliah, Organisasi",Belajar_Kelompok,0.0884,1.0,2.017
+"Kerja_PartTime, Olahraga, Organisasi",Belajar_Kelompok,0.0884,1.0,2.017
+"Kerja_PartTime, Olahraga, Organisasi","Belajar_Kelompok, Kuliah",0.0884,1.0,2.017
+"Kerja_PartTime, Kuliah, Olahraga, Organisasi",Belajar_Kelompok,0.0884,1.0,2.017
+"Kerja_PartTime, Perpustakaan",Belajar_Kelompok,0.0884,1.0,2.017
+"Kerja_PartTime, Perpustakaan","Belajar_Kelompok, Kuliah",0.0884,1.0,2.017
+"Kerja_PartTime, Kuliah, Perpustakaan",Belajar_Kelompok,0.0884,1.0,2.017
+"Kerja_PartTime, Olahraga, Perpustakaan",Belajar_Kelompok,0.0884,1.0,2.017
+"Kerja_PartTime, Olahraga, Perpustakaan","Belajar_Kelompok, Kuliah",0.0884,1.0,2.017
+"Kerja_PartTime, Kuliah, Olahraga, Perpustakaan",Belajar_Kelompok,0.0884,1.0,2.017
+"Kerja_PartTime, Organisasi, Perpustakaan",Belajar_Kelompok,0.0884,1.0,2.017
+"Kerja_PartTime, Organisasi, Perpustakaan","Belajar_Kelompok, Kuliah",0.0884,1.0,2.017
+"Kerja_PartTime, Kuliah, Organisasi, Perpustakaan",Belajar_Kelompok,0.0884,1.0,2.017
+"Kerja_PartTime, Olahraga, Organisasi, Perpustakaan",Belajar_Kelompok,0.0884,1.0,2.017
+"Kerja_PartTime, Olahraga, Organisasi, Perpustakaan","Belajar_Kelompok, Kuliah",0.0884,1.0,2.017
+"Kerja_PartTime, Kuliah, Olahraga, Organisasi, Perpustakaan",Belajar_Kelompok,0.0884,1.0,2.017
+"Game, Perpustakaan",Belajar_Kelompok,0.0508,1.0,2.017
+"Game, Perpustakaan","Belajar_Kelompok, Kuliah",0.0508,1.0,2.017
+"Game, Kuliah, Perpustakaan",Belajar_Kelompok,0.0508,1.0,2.017
+"Game, Nongkrong, Perpustakaan",Belajar_Kelompok,0.0508,1.0,2.017
+"Game, Nongkrong, Perpustakaan","Belajar_Kelompok, Kuliah",0.0508,1.0,2.017
+"Game, Kuliah, Nongkrong, Perpustakaan",Belajar_Kelompok,0.0508,1.0,2.017
+"Game, Olahraga, Perpustakaan",Belajar_Kelompok,0.0508,1.0,2.017
+"Game, Olahraga, Perpustakaan","Belajar_Kelompok, Kuliah",0.0508,1.0,2.017
+"Game, Kuliah, Olahraga, Perpustakaan",Belajar_Kelompok,0.0508,1.0,2.017
+"Game, Nongkrong, Olahraga, Perpustakaan",Belajar_Kelompok,0.0508,1.0,2.017
+"Game, Nongkrong, Olahraga, Perpustakaan","Belajar_Kelompok, Kuliah",0.0508,1.0,2.017
+"Game, Kuliah, Nongkrong, Olahraga, Perpustakaan",Belajar_Kelompok,0.0508,1.0,2.017
+"Nongkrong, Organisasi",Belajar_Kelompok,0.0877,1.0,2.017
+"Nongkrong, Organisasi","Belajar_Kelompok, Kuliah",0.0877,1.0,2.017
+"Kuliah, Nongkrong, Organisasi",Belajar_Kelompok,0.0877,1.0,2.017
+"Nongkrong, Olahraga, Organisasi",Belajar_Kelompok,0.0877,1.0,2.017
+"Nongkrong, Olahraga, Organisasi","Belajar_Kelompok, Kuliah",0.0877,1.0,2.017
+"Kuliah, Nongkrong, Olahraga, Organisasi",Belajar_Kelompok,0.0877,1.0,2.017
+"Nongkrong, Organisasi, Perpustakaan",Belajar_Kelompok,0.0877,1.0,2.017
+"Nongkrong, Organisasi, Perpustakaan","Belajar_Kelompok, Kuliah",0.0877,1.0,2.017
+"Kuliah, Nongkrong, Organisasi, Perpustakaan",Belajar_Kelompok,0.0877,1.0,2.017
+"Nongkrong, Olahraga, Organisasi, Perpustakaan",Belajar_Kelompok,0.0877,1.0,2.017
+"Nongkrong, Olahraga, Organisasi, Perpustakaan","Belajar_Kelompok, Kuliah",0.0877,1.0,2.017
+"Kuliah, Nongkrong, Olahraga, Organisasi, Perpustakaan",Belajar_Kelompok,0.0877,1.0,2.017
+"Nongkrong, Perpustakaan",Belajar_Kelompok,0.1385,1.0,2.017
+"Nongkrong, Perpustakaan","Belajar_Kelompok, Kuliah",0.1385,1.0,2.017
+"Kuliah, Nongkrong, Perpustakaan",Belajar_Kelompok,0.1385,1.0,2.017
+"Nongkrong, Olahraga, Perpustakaan",Belajar_Kelompok,0.1385,1.0,2.017
+"Nongkrong, Olahraga, Perpustakaan","Belajar_Kelompok, Kuliah",0.1385,1.0,2.017
+"Kuliah, Nongkrong, Olahraga, Perpustakaan",Belajar_Kelompok,0.1385,1.0,2.017
+"Belajar_Kelompok, Kerja_PartTime",Perpustakaan,0.0884,1.0,2.013
+"Belajar_Kelompok, Kerja_PartTime","Kuliah, Perpustakaan",0.0884,1.0,2.013
+"Belajar_Kelompok, Kerja_PartTime, Kuliah",Perpustakaan,0.0884,1.0,2.013
+"Kerja_PartTime, Olahraga",Perpustakaan,0.0884,1.0,2.013
+"Belajar_Kelompok, Kerja_PartTime, Olahraga",Perpustakaan,0.0884,1.0,2.013
+"Kerja_PartTime, Olahraga","Kuliah, Perpustakaan",0.0884,1.0,2.013
+"Kerja_PartTime, Kuliah, Olahraga",Perpustakaan,0.0884,1.0,2.013
+"Belajar_Kelompok, Kerja_PartTime, Olahraga","Kuliah, Perpustakaan",0.0884,1.0,2.013
+"Belajar_Kelompok, Kerja_PartTime, Kuliah, Olahraga",Perpustakaan,0.0884,1.0,2.013
+"Kerja_PartTime, Organisasi",Perpustakaan,0.0884,1.0,2.013
+"Belajar_Kelompok, Kerja_PartTime, Organisasi",Perpustakaan,0.0884,1.0,2.013
+"Kerja_PartTime, Organisasi","Kuliah, Perpustakaan",0.0884,1.0,2.013
+"Kerja_PartTime, Kuliah, Organisasi",Perpustakaan,0.0884,1.0,2.013
+"Belajar_Kelompok, Kerja_PartTime, Organisasi","Kuliah, Perpustakaan",0.0884,1.0,2.013
+"Belajar_Kelompok, Kerja_PartTime, Kuliah, Organisasi",Perpustakaan,0.0884,1.0,2.013
+"Kerja_PartTime, Olahraga, Organisasi",Perpustakaan,0.0884,1.0,2.013
+"Belajar_Kelompok, Kerja_PartTime, Olahraga, Organisasi",Perpustakaan,0.0884,1.0,2.013
+"Kerja_PartTime, Olahraga, Organisasi","Kuliah, Perpustakaan",0.0884,1.0,2.013
+"Kerja_PartTime, Kuliah, Olahraga, Organisasi",Perpustakaan,0.0884,1.0,2.013
+"Belajar_Kelompok, Kerja_PartTime, Olahraga, Organisasi","Kuliah, Perpustakaan",0.0884,1.0,2.013
+"Belajar_Kelompok, Kerja_PartTime, Kuliah, Olahraga, Organisasi",Perpustakaan,0.0884,1.0,2.013
+"Nongkrong, Organisasi",Perpustakaan,0.0877,1.0,2.013
+"Belajar_Kelompok, Nongkrong, Organisasi",Perpustakaan,0.0877,1.0,2.013
+"Nongkrong, Organisasi","Kuliah, Perpustakaan",0.0877,1.0,2.013
+"Kuliah, Nongkrong, Organisasi",Perpustakaan,0.0877,1.0,2.013
+"Belajar_Kelompok, Nongkrong, Organisasi","Kuliah, Perpustakaan",0.0877,1.0,2.013
+"Belajar_Kelompok, Kuliah, Nongkrong, Organisasi",Perpustakaan,0.0877,1.0,2.013
+"Nongkrong, Olahraga, Organisasi",Perpustakaan,0.0877,1.0,2.013
+"Belajar_Kelompok, Nongkrong, Olahraga, Organisasi",Perpustakaan,0.0877,1.0,2.013
+"Nongkrong, Olahraga, Organisasi","Kuliah, Perpustakaan",0.0877,1.0,2.013
+"Kuliah, Nongkrong, Olahraga, Organisasi",Perpustakaan,0.0877,1.0,2.013
+"Belajar_Kelompok, Nongkrong, Olahraga, Organisasi","Kuliah, Perpustakaan",0.0877,1.0,2.013
+"Belajar_Kelompok, Kuliah, Nongkrong, Olahraga, Organisasi",Perpustakaan,0.0877,1.0,2.013
+Perpustakaan,"Belajar_Kelompok, Organisasi",0.234,0.471,2.013
+"Belajar_Kelompok, Organisasi",Perpustakaan,0.234,1.0,2.013
+Perpustakaan,"Belajar_Kelompok, Kuliah, Organisasi",0.234,0.471,2.013
+"Belajar_Kelompok, Organisasi","Kuliah, Perpustakaan",0.234,1.0,2.013
+"Kuliah, Perpustakaan","Belajar_Kelompok, Organisasi",0.234,0.471,2.013
+"Belajar_Kelompok, Kuliah, Organisasi",Perpustakaan,0.234,1.0,2.013
+Perpustakaan,"Belajar_Kelompok, Olahraga, Organisasi",0.234,0.471,2.013
+"Belajar_Kelompok, Olahraga, Organisasi",Perpustakaan,0.234,1.0,2.013
+Perpustakaan,"Belajar_Kelompok, Kuliah, Olahraga, Organisasi",0.234,0.471,2.013
+"Kuliah, Perpustakaan","Belajar_Kelompok, Olahraga, Organisasi",0.234,0.471,2.013
+"Belajar_Kelompok, Olahraga, Organisasi","Kuliah, Perpustakaan",0.234,1.0,2.013
+"Belajar_Kelompok, Kuliah, Olahraga, Organisasi",Perpustakaan,0.234,1.0,2.013
+"Belajar_Kelompok, Olahraga","Organisasi, Perpustakaan",0.234,0.537,1.887
+"Organisasi, Perpustakaan","Belajar_Kelompok, Olahraga",0.234,0.822,1.887
+"Belajar_Kelompok, Olahraga","Kuliah, Organisasi, Perpustakaan",0.234,0.537,1.887
+"Organisasi, Perpustakaan","Belajar_Kelompok, Kuliah, Olahraga",0.234,0.822,1.887
+"Belajar_Kelompok, Kuliah, Olahraga","Organisasi, Perpustakaan",0.234,0.537,1.887
+"Kuliah, Organisasi, Perpustakaan","Belajar_Kelompok, Olahraga",0.234,0.822,1.887
+"Kerja_PartTime, Skipping",Nongkrong,0.0595,1.0,1.836
+"Game, Kerja_PartTime, Skipping",Nongkrong,0.0595,1.0,1.836
+"Kerja_PartTime, Skipping","Kuliah, Nongkrong",0.0595,1.0,1.836
+"Kerja_PartTime, Kuliah, Skipping",Nongkrong,0.0595,1.0,1.836
+"Game, Kerja_PartTime, Skipping","Kuliah, Nongkrong",0.0595,1.0,1.836
+"Game, Kerja_PartTime, Kuliah, Skipping",Nongkrong,0.0595,1.0,1.836
+Skipping,Nongkrong,0.0998,1.0,1.836
+"Game, Skipping",Nongkrong,0.0998,1.0,1.836
+Skipping,"Kuliah, Nongkrong",0.0998,1.0,1.836
+"Kuliah, Skipping",Nongkrong,0.0998,1.0,1.836
+"Game, Skipping","Kuliah, Nongkrong",0.0998,1.0,1.836
+"Game, Kuliah, Skipping",Nongkrong,0.0998,1.0,1.836
+"Game, Kerja_PartTime",Nongkrong,0.0595,1.0,1.836
+"Game, Kerja_PartTime","Kuliah, Nongkrong",0.0595,1.0,1.836
+"Game, Kerja_PartTime, Kuliah",Nongkrong,0.0595,1.0,1.836
+"Game, Perpustakaan",Nongkrong,0.0508,1.0,1.836
+"Belajar_Kelompok, Game, Perpustakaan",Nongkrong,0.0508,1.0,1.836
+"Game, Perpustakaan","Kuliah, Nongkrong",0.0508,1.0,1.836
+"Game, Kuliah, Perpustakaan",Nongkrong,0.0508,1.0,1.836
+"Belajar_Kelompok, Game, Perpustakaan","Kuliah, Nongkrong",0.0508,1.0,1.836
+"Belajar_Kelompok, Game, Kuliah, Perpustakaan",Nongkrong,0.0508,1.0,1.836
+"Game, Olahraga, Perpustakaan",Nongkrong,0.0508,1.0,1.836
+"Belajar_Kelompok, Game, Olahraga, Perpustakaan",Nongkrong,0.0508,1.0,1.836
+"Game, Olahraga, Perpustakaan","Kuliah, Nongkrong",0.0508,1.0,1.836
+"Game, Kuliah, Olahraga, Perpustakaan",Nongkrong,0.0508,1.0,1.836
+"Belajar_Kelompok, Game, Olahraga, Perpustakaan","Kuliah, Nongkrong",0.0508,1.0,1.836
+"Belajar_Kelompok, Game, Kuliah, Olahraga, Perpustakaan",Nongkrong,0.0508,1.0,1.836
+"Belajar_Kelompok, Game",Nongkrong,0.1006,1.0,1.836
+"Belajar_Kelompok, Game","Kuliah, Nongkrong",0.1006,1.0,1.836
+"Belajar_Kelompok, Game, Kuliah",Nongkrong,0.1006,1.0,1.836
+"Belajar_Kelompok, Game, Olahraga",Nongkrong,0.1006,1.0,1.836
+"Belajar_Kelompok, Game, Olahraga","Kuliah, Nongkrong",0.1006,1.0,1.836
+"Belajar_Kelompok, Game, Kuliah, Olahraga",Nongkrong,0.1006,1.0,1.836
+"Game, Olahraga",Nongkrong,0.1529,1.0,1.836
+"Game, Olahraga","Kuliah, Nongkrong",0.1529,1.0,1.836
+"Game, Kuliah, Olahraga",Nongkrong,0.1529,1.0,1.836
+Game,Nongkrong,0.3563,1.0,1.836
+Nongkrong,Game,0.3563,0.654,1.836
+Game,"Kuliah, Nongkrong",0.3563,1.0,1.836
+Nongkrong,"Game, Kuliah",0.3563,0.654,1.836
+"Game, Kuliah",Nongkrong,0.3563,1.0,1.836
+"Kuliah, Nongkrong",Game,0.3563,0.654,1.836
+Belajar_Kelompok,Perpustakaan,0.446,0.899,1.811
+Perpustakaan,Belajar_Kelompok,0.446,0.898,1.811
+Belajar_Kelompok,"Kuliah, Perpustakaan",0.446,0.899,1.811
+Perpustakaan,"Belajar_Kelompok, Kuliah",0.446,0.898,1.811
+"Belajar_Kelompok, Kuliah",Perpustakaan,0.446,0.899,1.811
+"Kuliah, Perpustakaan",Belajar_Kelompok,0.446,0.898,1.811
+Perpustakaan,"Belajar_Kelompok, Olahraga",0.3858,0.777,1.783
+"Belajar_Kelompok, Olahraga",Perpustakaan,0.3858,0.886,1.783
+Perpustakaan,"Belajar_Kelompok, Kuliah, Olahraga",0.3858,0.777,1.783
+"Belajar_Kelompok, Olahraga","Kuliah, Perpustakaan",0.3858,0.886,1.783
+"Kuliah, Perpustakaan","Belajar_Kelompok, Olahraga",0.3858,0.777,1.783
+"Belajar_Kelompok, Kuliah, Olahraga",Perpustakaan,0.3858,0.886,1.783
+Belajar_Kelompok,"Olahraga, Perpustakaan",0.3858,0.778,1.782
+"Olahraga, Perpustakaan",Belajar_Kelompok,0.3858,0.884,1.782
+Belajar_Kelompok,"Kuliah, Olahraga, Perpustakaan",0.3858,0.778,1.782
+"Belajar_Kelompok, Kuliah","Olahraga, Perpustakaan",0.3858,0.778,1.782
+"Olahraga, Perpustakaan","Belajar_Kelompok, Kuliah",0.3858,0.884,1.782
+"Kuliah, Olahraga, Perpustakaan",Belajar_Kelompok,0.3858,0.884,1.782
+Organisasi,"Olahraga, Perpustakaan",0.2846,0.745,1.708
+"Olahraga, Perpustakaan",Organisasi,0.2846,0.652,1.708
+Organisasi,"Kuliah, Olahraga, Perpustakaan",0.2846,0.745,1.708
+"Kuliah, Organisasi","Olahraga, Perpustakaan",0.2846,0.745,1.708
+"Olahraga, Perpustakaan","Kuliah, Organisasi",0.2846,0.652,1.708
+"Kuliah, Olahraga, Perpustakaan",Organisasi,0.2846,0.652,1.708
+"Belajar_Kelompok, Nongkrong","Olahraga, Perpustakaan",0.1385,0.735,1.685
+"Belajar_Kelompok, Nongkrong","Kuliah, Olahraga, Perpustakaan",0.1385,0.735,1.685
+"Belajar_Kelompok, Kuliah, Nongkrong","Olahraga, Perpustakaan",0.1385,0.735,1.685
+"Nongkrong, Perpustakaan",Organisasi,0.0877,0.633,1.659
+"Belajar_Kelompok, Nongkrong, Perpustakaan",Organisasi,0.0877,0.633,1.659
+"Nongkrong, Perpustakaan","Kuliah, Organisasi",0.0877,0.633,1.659
+"Kuliah, Nongkrong, Perpustakaan",Organisasi,0.0877,0.633,1.659
+"Belajar_Kelompok, Nongkrong, Perpustakaan","Kuliah, Organisasi",0.0877,0.633,1.659
+"Belajar_Kelompok, Kuliah, Nongkrong, Perpustakaan",Organisasi,0.0877,0.633,1.659
+"Nongkrong, Perpustakaan","Olahraga, Organisasi",0.0877,0.633,1.659
+"Nongkrong, Olahraga, Perpustakaan",Organisasi,0.0877,0.633,1.659
+"Belajar_Kelompok, Nongkrong, Perpustakaan","Olahraga, Organisasi",0.0877,0.633,1.659
+"Belajar_Kelompok, Nongkrong, Olahraga, Perpustakaan",Organisasi,0.0877,0.633,1.659
+"Nongkrong, Perpustakaan","Kuliah, Olahraga, Organisasi",0.0877,0.633,1.659
+"Kuliah, Nongkrong, Perpustakaan","Olahraga, Organisasi",0.0877,0.633,1.659
+"Nongkrong, Olahraga, Perpustakaan","Kuliah, Organisasi",0.0877,0.633,1.659
+"Kuliah, Nongkrong, Olahraga, Perpustakaan",Organisasi,0.0877,0.633,1.659
+"Belajar_Kelompok, Nongkrong, Perpustakaan","Kuliah, Olahraga, Organisasi",0.0877,0.633,1.659
+"Belajar_Kelompok, Kuliah, Nongkrong, Perpustakaan","Olahraga, Organisasi",0.0877,0.633,1.659
+"Belajar_Kelompok, Nongkrong, Olahraga, Perpustakaan","Kuliah, Organisasi",0.0877,0.633,1.659
+"Belajar_Kelompok, Kuliah, Nongkrong, Olahraga, Perpustakaan",Organisasi,0.0877,0.633,1.659
+Belajar_Kelompok,"Organisasi, Perpustakaan",0.234,0.472,1.657
+"Organisasi, Perpustakaan",Belajar_Kelompok,0.234,0.822,1.657
+Belajar_Kelompok,"Kuliah, Organisasi, Perpustakaan",0.234,0.472,1.657
+"Belajar_Kelompok, Kuliah","Organisasi, Perpustakaan",0.234,0.472,1.657
+"Organisasi, Perpustakaan","Belajar_Kelompok, Kuliah",0.234,0.822,1.657
+"Kuliah, Organisasi, Perpustakaan",Belajar_Kelompok,0.234,0.822,1.657
+Belajar_Kelompok,"Olahraga, Organisasi, Perpustakaan",0.234,0.472,1.657
+"Olahraga, Organisasi, Perpustakaan",Belajar_Kelompok,0.234,0.822,1.657
+Belajar_Kelompok,"Kuliah, Olahraga, Organisasi, Perpustakaan",0.234,0.472,1.657
+"Belajar_Kelompok, Kuliah","Olahraga, Organisasi, Perpustakaan",0.234,0.472,1.657
+"Olahraga, Organisasi, Perpustakaan","Belajar_Kelompok, Kuliah",0.234,0.822,1.657
+"Kuliah, Olahraga, Organisasi, Perpustakaan",Belajar_Kelompok,0.234,0.822,1.657
+"Belajar_Kelompok, Nongkrong","Organisasi, Perpustakaan",0.0877,0.466,1.636
+"Belajar_Kelompok, Nongkrong","Kuliah, Organisasi, Perpustakaan",0.0877,0.466,1.636
+"Belajar_Kelompok, Kuliah, Nongkrong","Organisasi, Perpustakaan",0.0877,0.466,1.636
+"Belajar_Kelompok, Nongkrong","Olahraga, Organisasi, Perpustakaan",0.0877,0.466,1.636
+"Belajar_Kelompok, Nongkrong, Olahraga","Organisasi, Perpustakaan",0.0877,0.466,1.636
+"Belajar_Kelompok, Nongkrong","Kuliah, Olahraga, Organisasi, Perpustakaan",0.0877,0.466,1.636
+"Belajar_Kelompok, Kuliah, Nongkrong","Olahraga, Organisasi, Perpustakaan",0.0877,0.466,1.636
+"Belajar_Kelompok, Nongkrong, Olahraga","Kuliah, Organisasi, Perpustakaan",0.0877,0.466,1.636
+"Belajar_Kelompok, Kuliah, Nongkrong, Olahraga","Organisasi, Perpustakaan",0.0877,0.466,1.636
+Organisasi,"Belajar_Kelompok, Olahraga, Perpustakaan",0.234,0.613,1.588
+"Belajar_Kelompok, Olahraga, Perpustakaan",Organisasi,0.234,0.606,1.588
+Organisasi,"Belajar_Kelompok, Kuliah, Olahraga, Perpustakaan",0.234,0.613,1.588
+"Kuliah, Organisasi","Belajar_Kelompok, Olahraga, Perpustakaan",0.234,0.613,1.588
+"Belajar_Kelompok, Olahraga, Perpustakaan","Kuliah, Organisasi",0.234,0.606,1.588
+"Belajar_Kelompok, Kuliah, Olahraga, Perpustakaan",Organisasi,0.234,0.606,1.588
+Kerja_PartTime,Organisasi,0.0884,0.598,1.565
+Kerja_PartTime,"Kuliah, Organisasi",0.0884,0.598,1.565
+"Kerja_PartTime, Kuliah",Organisasi,0.0884,0.598,1.565
+Kerja_PartTime,"Olahraga, Organisasi",0.0884,0.598,1.565
+Kerja_PartTime,"Kuliah, Olahraga, Organisasi",0.0884,0.598,1.565
+"Kerja_PartTime, Kuliah","Olahraga, Organisasi",0.0884,0.598,1.565
+Kerja_PartTime,"Belajar_Kelompok, Olahraga, Perpustakaan",0.0884,0.598,1.549
+Kerja_PartTime,"Belajar_Kelompok, Kuliah, Olahraga, Perpustakaan",0.0884,0.598,1.549
+"Kerja_PartTime, Kuliah","Belajar_Kelompok, Olahraga, Perpustakaan",0.0884,0.598,1.549
+Organisasi,Perpustakaan,0.2846,0.745,1.501
+Perpustakaan,Organisasi,0.2846,0.573,1.501
+Organisasi,"Kuliah, Perpustakaan",0.2846,0.745,1.501
+Perpustakaan,"Kuliah, Organisasi",0.2846,0.573,1.501
+"Kuliah, Organisasi",Perpustakaan,0.2846,0.745,1.501
+"Kuliah, Perpustakaan",Organisasi,0.2846,0.573,1.501
+Perpustakaan,"Olahraga, Organisasi",0.2846,0.573,1.501
+"Olahraga, Organisasi",Perpustakaan,0.2846,0.745,1.501
+Perpustakaan,"Kuliah, Olahraga, Organisasi",0.2846,0.573,1.501
+"Kuliah, Perpustakaan","Olahraga, Organisasi",0.2846,0.573,1.501
+"Olahraga, Organisasi","Kuliah, Perpustakaan",0.2846,0.745,1.501
+"Kuliah, Olahraga, Organisasi",Perpustakaan,0.2846,0.745,1.501
+"Belajar_Kelompok, Nongkrong",Game,0.1006,0.534,1.5
+"Belajar_Kelompok, Nongkrong","Game, Kuliah",0.1006,0.534,1.5
+"Belajar_Kelompok, Kuliah, Nongkrong",Game,0.1006,0.534,1.5
+"Belajar_Kelompok, Nongkrong, Olahraga",Game,0.1006,0.534,1.5
+"Belajar_Kelompok, Nongkrong, Olahraga","Game, Kuliah",0.1006,0.534,1.5
+"Belajar_Kelompok, Kuliah, Nongkrong, Olahraga",Game,0.1006,0.534,1.5
+"Belajar_Kelompok, Nongkrong",Perpustakaan,0.1385,0.735,1.48
+"Belajar_Kelompok, Nongkrong","Kuliah, Perpustakaan",0.1385,0.735,1.48
+"Belajar_Kelompok, Kuliah, Nongkrong",Perpustakaan,0.1385,0.735,1.48
+"Belajar_Kelompok, Nongkrong, Olahraga",Perpustakaan,0.1385,0.735,1.48
+"Belajar_Kelompok, Nongkrong, Olahraga","Kuliah, Perpustakaan",0.1385,0.735,1.48
+"Belajar_Kelompok, Kuliah, Nongkrong, Olahraga",Perpustakaan,0.1385,0.735,1.48
+Organisasi,"Belajar_Kelompok, Olahraga",0.234,0.613,1.406
+"Belajar_Kelompok, Olahraga",Organisasi,0.234,0.537,1.406
+Organisasi,"Belajar_Kelompok, Kuliah, Olahraga",0.234,0.613,1.406
+"Belajar_Kelompok, Olahraga","Kuliah, Organisasi",0.234,0.537,1.406
+"Kuliah, Organisasi","Belajar_Kelompok, Olahraga",0.234,0.613,1.406
+"Belajar_Kelompok, Kuliah, Olahraga",Organisasi,0.234,0.537,1.406
+Organisasi,"Belajar_Kelompok, Perpustakaan",0.234,0.613,1.374
+"Belajar_Kelompok, Perpustakaan",Organisasi,0.234,0.525,1.374
+Organisasi,"Belajar_Kelompok, Kuliah, Perpustakaan",0.234,0.613,1.374
+"Belajar_Kelompok, Perpustakaan","Kuliah, Organisasi",0.234,0.525,1.374
+"Kuliah, Organisasi","Belajar_Kelompok, Perpustakaan",0.234,0.613,1.374
+"Belajar_Kelompok, Kuliah, Perpustakaan",Organisasi,0.234,0.525,1.374
+"Belajar_Kelompok, Perpustakaan","Olahraga, Organisasi",0.234,0.525,1.374
+"Olahraga, Organisasi","Belajar_Kelompok, Perpustakaan",0.234,0.613,1.374
+"Belajar_Kelompok, Perpustakaan","Kuliah, Olahraga, Organisasi",0.234,0.525,1.374
+"Olahraga, Organisasi","Belajar_Kelompok, Kuliah, Perpustakaan",0.234,0.613,1.374
+"Belajar_Kelompok, Kuliah, Perpustakaan","Olahraga, Organisasi",0.234,0.525,1.374
+"Kuliah, Olahraga, Organisasi","Belajar_Kelompok, Perpustakaan",0.234,0.613,1.374
+Kerja_PartTime,"Belajar_Kelompok, Olahraga",0.0884,0.598,1.372
+Kerja_PartTime,"Belajar_Kelompok, Kuliah, Olahraga",0.0884,0.598,1.372
+"Kerja_PartTime, Kuliah","Belajar_Kelompok, Olahraga",0.0884,0.598,1.372
+Kerja_PartTime,"Olahraga, Perpustakaan",0.0884,0.598,1.369
+Kerja_PartTime,"Kuliah, Olahraga, Perpustakaan",0.0884,0.598,1.369
+"Kerja_PartTime, Kuliah","Olahraga, Perpustakaan",0.0884,0.598,1.369
+"Belajar_Kelompok, Kerja_PartTime",Olahraga,0.0884,1.0,1.358
+"Belajar_Kelompok, Kerja_PartTime","Kuliah, Olahraga",0.0884,1.0,1.358
+"Belajar_Kelompok, Kerja_PartTime, Kuliah",Olahraga,0.0884,1.0,1.358
+"Kerja_PartTime, Organisasi",Olahraga,0.0884,1.0,1.358
+"Belajar_Kelompok, Kerja_PartTime, Organisasi",Olahraga,0.0884,1.0,1.358
+"Kerja_PartTime, Organisasi","Kuliah, Olahraga",0.0884,1.0,1.358
+"Kerja_PartTime, Kuliah, Organisasi",Olahraga,0.0884,1.0,1.358
+"Belajar_Kelompok, Kerja_PartTime, Organisasi","Kuliah, Olahraga",0.0884,1.0,1.358
+"Belajar_Kelompok, Kerja_PartTime, Kuliah, Organisasi",Olahraga,0.0884,1.0,1.358
+"Kerja_PartTime, Perpustakaan",Olahraga,0.0884,1.0,1.358
+"Belajar_Kelompok, Kerja_PartTime, Perpustakaan",Olahraga,0.0884,1.0,1.358
+"Kerja_PartTime, Perpustakaan","Kuliah, Olahraga",0.0884,1.0,1.358
+"Kerja_PartTime, Kuliah, Perpustakaan",Olahraga,0.0884,1.0,1.358
+"Belajar_Kelompok, Kerja_PartTime, Perpustakaan","Kuliah, Olahraga",0.0884,1.0,1.358
+"Belajar_Kelompok, Kerja_PartTime, Kuliah, Perpustakaan",Olahraga,0.0884,1.0,1.358
+"Kerja_PartTime, Organisasi, Perpustakaan",Olahraga,0.0884,1.0,1.358
+"Belajar_Kelompok, Kerja_PartTime, Organisasi, Perpustakaan",Olahraga,0.0884,1.0,1.358
+"Kerja_PartTime, Organisasi, Perpustakaan","Kuliah, Olahraga",0.0884,1.0,1.358
+"Kerja_PartTime, Kuliah, Organisasi, Perpustakaan",Olahraga,0.0884,1.0,1.358
+"Belajar_Kelompok, Kerja_PartTime, Organisasi, Perpustakaan","Kuliah, Olahraga",0.0884,1.0,1.358
+"Belajar_Kelompok, Kerja_PartTime, Kuliah, Organisasi, Perpustakaan",Olahraga,0.0884,1.0,1.358
+"Game, Perpustakaan",Olahraga,0.0508,1.0,1.358
+"Belajar_Kelompok, Game, Perpustakaan",Olahraga,0.0508,1.0,1.358
+"Game, Perpustakaan","Kuliah, Olahraga",0.0508,1.0,1.358
+"Game, Kuliah, Perpustakaan",Olahraga,0.0508,1.0,1.358
+"Belajar_Kelompok, Game, Perpustakaan","Kuliah, Olahraga",0.0508,1.0,1.358
+"Belajar_Kelompok, Game, Kuliah, Perpustakaan",Olahraga,0.0508,1.0,1.358
+"Game, Nongkrong, Perpustakaan",Olahraga,0.0508,1.0,1.358
+"Belajar_Kelompok, Game, Nongkrong, Perpustakaan",Olahraga,0.0508,1.0,1.358
+"Game, Nongkrong, Perpustakaan","Kuliah, Olahraga",0.0508,1.0,1.358
+"Game, Kuliah, Nongkrong, Perpustakaan",Olahraga,0.0508,1.0,1.358
+"Belajar_Kelompok, Game, Nongkrong, Perpustakaan","Kuliah, Olahraga",0.0508,1.0,1.358
+"Belajar_Kelompok, Game, Kuliah, Nongkrong, Perpustakaan",Olahraga,0.0508,1.0,1.358
+"Belajar_Kelompok, Game",Olahraga,0.1006,1.0,1.358
+"Belajar_Kelompok, Game","Kuliah, Olahraga",0.1006,1.0,1.358
+"Belajar_Kelompok, Game, Kuliah",Olahraga,0.1006,1.0,1.358
+"Belajar_Kelompok, Game, Nongkrong",Olahraga,0.1006,1.0,1.358
+"Belajar_Kelompok, Game, Nongkrong","Kuliah, Olahraga",0.1006,1.0,1.358
+"Belajar_Kelompok, Game, Kuliah, Nongkrong",Olahraga,0.1006,1.0,1.358
+"Nongkrong, Organisasi",Olahraga,0.0877,1.0,1.358
+"Belajar_Kelompok, Nongkrong, Organisasi",Olahraga,0.0877,1.0,1.358
+"Nongkrong, Organisasi","Kuliah, Olahraga",0.0877,1.0,1.358
+"Kuliah, Nongkrong, Organisasi",Olahraga,0.0877,1.0,1.358
+"Belajar_Kelompok, Nongkrong, Organisasi","Kuliah, Olahraga",0.0877,1.0,1.358
+"Belajar_Kelompok, Kuliah, Nongkrong, Organisasi",Olahraga,0.0877,1.0,1.358
+"Nongkrong, Organisasi, Perpustakaan",Olahraga,0.0877,1.0,1.358
+"Belajar_Kelompok, Nongkrong, Organisasi, Perpustakaan",Olahraga,0.0877,1.0,1.358
+"Nongkrong, Organisasi, Perpustakaan","Kuliah, Olahraga",0.0877,1.0,1.358
+"Kuliah, Nongkrong, Organisasi, Perpustakaan",Olahraga,0.0877,1.0,1.358
+"Belajar_Kelompok, Nongkrong, Organisasi, Perpustakaan","Kuliah, Olahraga",0.0877,1.0,1.358
+"Belajar_Kelompok, Kuliah, Nongkrong, Organisasi, Perpustakaan",Olahraga,0.0877,1.0,1.358
+"Belajar_Kelompok, Organisasi",Olahraga,0.234,1.0,1.358
+"Belajar_Kelompok, Organisasi","Kuliah, Olahraga",0.234,1.0,1.358
+"Belajar_Kelompok, Kuliah, Organisasi",Olahraga,0.234,1.0,1.358
+"Belajar_Kelompok, Organisasi, Perpustakaan",Olahraga,0.234,1.0,1.358
+"Belajar_Kelompok, Organisasi, Perpustakaan","Kuliah, Olahraga",0.234,1.0,1.358
+"Belajar_Kelompok, Kuliah, Organisasi, Perpustakaan",Olahraga,0.234,1.0,1.358
+"Organisasi, Perpustakaan",Olahraga,0.2846,1.0,1.358
+"Organisasi, Perpustakaan","Kuliah, Olahraga",0.2846,1.0,1.358
+"Kuliah, Organisasi, Perpustakaan",Olahraga,0.2846,1.0,1.358
+Olahraga,Organisasi,0.3818,0.519,1.358
+Organisasi,Olahraga,0.3818,1.0,1.358
+Olahraga,"Kuliah, Organisasi",0.3818,0.519,1.358
+Organisasi,"Kuliah, Olahraga",0.3818,1.0,1.358
+"Kuliah, Olahraga",Organisasi,0.3818,0.519,1.358
+"Kuliah, Organisasi",Olahraga,0.3818,1.0,1.358
+"Belajar_Kelompok, Nongkrong, Perpustakaan",Olahraga,0.1385,1.0,1.358
+"Belajar_Kelompok, Nongkrong, Perpustakaan","Kuliah, Olahraga",0.1385,1.0,1.358
+"Belajar_Kelompok, Kuliah, Nongkrong, Perpustakaan",Olahraga,0.1385,1.0,1.358
+"Belajar_Kelompok, Nongkrong",Olahraga,0.1884,1.0,1.358
+"Belajar_Kelompok, Nongkrong","Kuliah, Olahraga",0.1884,1.0,1.358
+"Belajar_Kelompok, Kuliah, Nongkrong",Olahraga,0.1884,1.0,1.358
+"Nongkrong, Perpustakaan",Olahraga,0.1385,1.0,1.358
+"Nongkrong, Perpustakaan","Kuliah, Olahraga",0.1385,1.0,1.358
+"Kuliah, Nongkrong, Perpustakaan",Olahraga,0.1385,1.0,1.358
+Kerja_PartTime,"Belajar_Kelompok, Perpustakaan",0.0884,0.598,1.34
+Kerja_PartTime,"Belajar_Kelompok, Kuliah, Perpustakaan",0.0884,0.598,1.34
+"Kerja_PartTime, Kuliah","Belajar_Kelompok, Perpustakaan",0.0884,0.598,1.34
+"Game, Olahraga",Belajar_Kelompok,0.1006,0.658,1.327
+"Game, Olahraga","Belajar_Kelompok, Kuliah",0.1006,0.658,1.327
+"Game, Kuliah, Olahraga",Belajar_Kelompok,0.1006,0.658,1.327
+"Game, Nongkrong, Olahraga",Belajar_Kelompok,0.1006,0.658,1.327
+"Game, Nongkrong, Olahraga","Belajar_Kelompok, Kuliah",0.1006,0.658,1.327
+"Game, Kuliah, Nongkrong, Olahraga",Belajar_Kelompok,0.1006,0.658,1.327
+Belajar_Kelompok,Organisasi,0.234,0.472,1.236
+Organisasi,Belajar_Kelompok,0.234,0.613,1.236
+Belajar_Kelompok,"Kuliah, Organisasi",0.234,0.472,1.236
+Organisasi,"Belajar_Kelompok, Kuliah",0.234,0.613,1.236
+"Belajar_Kelompok, Kuliah",Organisasi,0.234,0.472,1.236
+"Kuliah, Organisasi",Belajar_Kelompok,0.234,0.613,1.236
+Belajar_Kelompok,"Olahraga, Organisasi",0.234,0.472,1.236
+"Olahraga, Organisasi",Belajar_Kelompok,0.234,0.613,1.236
+Belajar_Kelompok,"Kuliah, Olahraga, Organisasi",0.234,0.472,1.236
+"Belajar_Kelompok, Kuliah","Olahraga, Organisasi",0.234,0.472,1.236
+"Olahraga, Organisasi","Belajar_Kelompok, Kuliah",0.234,0.613,1.236
+"Kuliah, Olahraga, Organisasi",Belajar_Kelompok,0.234,0.613,1.236
+"Belajar_Kelompok, Nongkrong",Organisasi,0.0877,0.466,1.22
+"Belajar_Kelompok, Nongkrong","Kuliah, Organisasi",0.0877,0.466,1.22
+"Belajar_Kelompok, Kuliah, Nongkrong",Organisasi,0.0877,0.466,1.22
+"Belajar_Kelompok, Nongkrong","Olahraga, Organisasi",0.0877,0.466,1.22
+"Belajar_Kelompok, Nongkrong, Olahraga",Organisasi,0.0877,0.466,1.22
+"Belajar_Kelompok, Nongkrong","Kuliah, Olahraga, Organisasi",0.0877,0.466,1.22
+"Belajar_Kelompok, Kuliah, Nongkrong","Olahraga, Organisasi",0.0877,0.466,1.22
+"Belajar_Kelompok, Nongkrong, Olahraga","Kuliah, Organisasi",0.0877,0.466,1.22
+"Belajar_Kelompok, Kuliah, Nongkrong, Olahraga",Organisasi,0.0877,0.466,1.22
+Kerja_PartTime,Belajar_Kelompok,0.0884,0.598,1.205
+Kerja_PartTime,"Belajar_Kelompok, Kuliah",0.0884,0.598,1.205
+"Kerja_PartTime, Kuliah",Belajar_Kelompok,0.0884,0.598,1.205
+Kerja_PartTime,Perpustakaan,0.0884,0.598,1.203
+Kerja_PartTime,"Kuliah, Perpustakaan",0.0884,0.598,1.203
+"Kerja_PartTime, Kuliah",Perpustakaan,0.0884,0.598,1.203
+Belajar_Kelompok,Olahraga,0.4357,0.879,1.193
+Olahraga,Belajar_Kelompok,0.4357,0.592,1.193
+Belajar_Kelompok,"Kuliah, Olahraga",0.4357,0.879,1.193
+Olahraga,"Belajar_Kelompok, Kuliah",0.4357,0.592,1.193
+"Belajar_Kelompok, Kuliah",Olahraga,0.4357,0.879,1.193
+"Kuliah, Olahraga",Belajar_Kelompok,0.4357,0.592,1.193
+Olahraga,Perpustakaan,0.4365,0.593,1.193
+Perpustakaan,Olahraga,0.4365,0.879,1.193
+Olahraga,"Kuliah, Perpustakaan",0.4365,0.593,1.193
+Perpustakaan,"Kuliah, Olahraga",0.4365,0.879,1.193
+"Kuliah, Olahraga",Perpustakaan,0.4365,0.593,1.193
+"Kuliah, Perpustakaan",Olahraga,0.4365,0.879,1.193
+Olahraga,"Belajar_Kelompok, Perpustakaan",0.3858,0.524,1.175
+"Belajar_Kelompok, Perpustakaan",Olahraga,0.3858,0.865,1.175
+Olahraga,"Belajar_Kelompok, Kuliah, Perpustakaan",0.3858,0.524,1.175
+"Belajar_Kelompok, Perpustakaan","Kuliah, Olahraga",0.3858,0.865,1.175
+"Kuliah, Olahraga","Belajar_Kelompok, Perpustakaan",0.3858,0.524,1.175
+"Belajar_Kelompok, Kuliah, Perpustakaan",Olahraga,0.3858,0.865,1.175
+"Belajar_Kelompok, Game","Olahraga, Perpustakaan",0.0508,0.505,1.156
+"Belajar_Kelompok, Game","Kuliah, Olahraga, Perpustakaan",0.0508,0.505,1.156
+"Belajar_Kelompok, Game, Kuliah","Olahraga, Perpustakaan",0.0508,0.505,1.156
+"Belajar_Kelompok, Game, Nongkrong","Olahraga, Perpustakaan",0.0508,0.505,1.156
+"Belajar_Kelompok, Game, Nongkrong","Kuliah, Olahraga, Perpustakaan",0.0508,0.505,1.156
+"Belajar_Kelompok, Game, Kuliah, Nongkrong","Olahraga, Perpustakaan",0.0508,0.505,1.156
+"Nongkrong, Olahraga",Belajar_Kelompok,0.1884,0.552,1.113
+"Nongkrong, Olahraga","Belajar_Kelompok, Kuliah",0.1884,0.552,1.113
+"Kuliah, Nongkrong, Olahraga",Belajar_Kelompok,0.1884,0.552,1.113
+"Belajar_Kelompok, Game",Perpustakaan,0.0508,0.505,1.016
+"Belajar_Kelompok, Game","Kuliah, Perpustakaan",0.0508,0.505,1.016
+"Belajar_Kelompok, Game, Kuliah",Perpustakaan,0.0508,0.505,1.016
+"Belajar_Kelompok, Game, Nongkrong",Perpustakaan,0.0508,0.505,1.016
+"Belajar_Kelompok, Game, Nongkrong","Kuliah, Perpustakaan",0.0508,0.505,1.016
+"Belajar_Kelompok, Game, Kuliah, Nongkrong",Perpustakaan,0.0508,0.505,1.016
+"Belajar_Kelompok, Game, Olahraga",Perpustakaan,0.0508,0.505,1.016
+"Belajar_Kelompok, Game, Olahraga","Kuliah, Perpustakaan",0.0508,0.505,1.016
+"Belajar_Kelompok, Game, Kuliah, Olahraga",Perpustakaan,0.0508,0.505,1.016
+"Belajar_Kelompok, Game, Nongkrong, Olahraga",Perpustakaan,0.0508,0.505,1.016
+"Belajar_Kelompok, Game, Nongkrong, Olahraga","Kuliah, Perpustakaan",0.0508,0.505,1.016
+"Belajar_Kelompok, Game, Kuliah, Nongkrong, Olahraga",Perpustakaan,0.0508,0.505,1.016
+"Kerja_PartTime, Skipping",Kuliah,0.0595,1.0,1.0
+"Game, Kerja_PartTime, Skipping",Kuliah,0.0595,1.0,1.0
+"Kerja_PartTime, Nongkrong, Skipping",Kuliah,0.0595,1.0,1.0
+"Game, Kerja_PartTime, Nongkrong, Skipping",Kuliah,0.0595,1.0,1.0
+Skipping,Kuliah,0.0998,1.0,1.0
+"Game, Skipping",Kuliah,0.0998,1.0,1.0
+"Nongkrong, Skipping",Kuliah,0.0998,1.0,1.0
+"Game, Nongkrong, Skipping",Kuliah,0.0998,1.0,1.0
+"Game, Kerja_PartTime",Kuliah,0.0595,1.0,1.0
+"Kerja_PartTime, Nongkrong",Kuliah,0.0595,1.0,1.0
+"Game, Kerja_PartTime, Nongkrong",Kuliah,0.0595,1.0,1.0
+"Belajar_Kelompok, Kerja_PartTime",Kuliah,0.0884,1.0,1.0
+"Kerja_PartTime, Olahraga",Kuliah,0.0884,1.0,1.0
+"Belajar_Kelompok, Kerja_PartTime, Olahraga",Kuliah,0.0884,1.0,1.0
+"Kerja_PartTime, Organisasi",Kuliah,0.0884,1.0,1.0
+"Belajar_Kelompok, Kerja_PartTime, Organisasi",Kuliah,0.0884,1.0,1.0
+"Kerja_PartTime, Olahraga, Organisasi",Kuliah,0.0884,1.0,1.0
+"Belajar_Kelompok, Kerja_PartTime, Olahraga, Organisasi",Kuliah,0.0884,1.0,1.0
+"Kerja_PartTime, Perpustakaan",Kuliah,0.0884,1.0,1.0
+"Belajar_Kelompok, Kerja_PartTime, Perpustakaan",Kuliah,0.0884,1.0,1.0
+"Kerja_PartTime, Olahraga, Perpustakaan",Kuliah,0.0884,1.0,1.0
+"Belajar_Kelompok, Kerja_PartTime, Olahraga, Perpustakaan",Kuliah,0.0884,1.0,1.0
+"Kerja_PartTime, Organisasi, Perpustakaan",Kuliah,0.0884,1.0,1.0
+"Belajar_Kelompok, Kerja_PartTime, Organisasi, Perpustakaan",Kuliah,0.0884,1.0,1.0
+"Kerja_PartTime, Olahraga, Organisasi, Perpustakaan",Kuliah,0.0884,1.0,1.0
+"Belajar_Kelompok, Kerja_PartTime, Olahraga, Organisasi, Perpustakaan",Kuliah,0.0884,1.0,1.0
+Kerja_PartTime,Kuliah,0.1479,1.0,1.0
+"Game, Perpustakaan",Kuliah,0.0508,1.0,1.0
+"Belajar_Kelompok, Game, Perpustakaan",Kuliah,0.0508,1.0,1.0
+"Game, Nongkrong, Perpustakaan",Kuliah,0.0508,1.0,1.0
+"Belajar_Kelompok, Game, Nongkrong, Perpustakaan",Kuliah,0.0508,1.0,1.0
+"Game, Olahraga, Perpustakaan",Kuliah,0.0508,1.0,1.0
+"Belajar_Kelompok, Game, Olahraga, Perpustakaan",Kuliah,0.0508,1.0,1.0
+"Game, Nongkrong, Olahraga, Perpustakaan",Kuliah,0.0508,1.0,1.0
+"Belajar_Kelompok, Game, Nongkrong, Olahraga, Perpustakaan",Kuliah,0.0508,1.0,1.0
+"Belajar_Kelompok, Game",Kuliah,0.1006,1.0,1.0
+"Belajar_Kelompok, Game, Nongkrong",Kuliah,0.1006,1.0,1.0
+"Belajar_Kelompok, Game, Olahraga",Kuliah,0.1006,1.0,1.0
+"Belajar_Kelompok, Game, Nongkrong, Olahraga",Kuliah,0.1006,1.0,1.0
+"Game, Olahraga",Kuliah,0.1529,1.0,1.0
+"Game, Nongkrong, Olahraga",Kuliah,0.1529,1.0,1.0
+Game,Kuliah,0.3563,1.0,1.0
+"Game, Nongkrong",Kuliah,0.3563,1.0,1.0
+"Nongkrong, Organisasi",Kuliah,0.0877,1.0,1.0
+"Belajar_Kelompok, Nongkrong, Organisasi",Kuliah,0.0877,1.0,1.0
+"Nongkrong, Olahraga, Organisasi",Kuliah,0.0877,1.0,1.0
+"Belajar_Kelompok, Nongkrong, Olahraga, Organisasi",Kuliah,0.0877,1.0,1.0
+"Nongkrong, Organisasi, Perpustakaan",Kuliah,0.0877,1.0,1.0
+"Belajar_Kelompok, Nongkrong, Organisasi, Perpustakaan",Kuliah,0.0877,1.0,1.0
+"Nongkrong, Olahraga, Organisasi, Perpustakaan",Kuliah,0.0877,1.0,1.0
+"Belajar_Kelompok, Nongkrong, Olahraga, Organisasi, Perpustakaan",Kuliah,0.0877,1.0,1.0
+"Belajar_Kelompok, Organisasi",Kuliah,0.234,1.0,1.0
+"Belajar_Kelompok, Olahraga, Organisasi",Kuliah,0.234,1.0,1.0
+"Belajar_Kelompok, Organisasi, Perpustakaan",Kuliah,0.234,1.0,1.0
+"Belajar_Kelompok, Olahraga, Organisasi, Perpustakaan",Kuliah,0.234,1.0,1.0
+"Organisasi, Perpustakaan",Kuliah,0.2846,1.0,1.0
+"Olahraga, Organisasi, Perpustakaan",Kuliah,0.2846,1.0,1.0
+Organisasi,Kuliah,0.3818,1.0,1.0
+"Olahraga, Organisasi",Kuliah,0.3818,1.0,1.0
+"Belajar_Kelompok, Nongkrong, Perpustakaan",Kuliah,0.1385,1.0,1.0
+"Belajar_Kelompok, Nongkrong, Olahraga, Perpustakaan",Kuliah,0.1385,1.0,1.0
+"Belajar_Kelompok, Nongkrong",Kuliah,0.1884,1.0,1.0
+"Belajar_Kelompok, Nongkrong, Olahraga",Kuliah,0.1884,1.0,1.0
+"Belajar_Kelompok, Olahraga, Perpustakaan",Kuliah,0.3858,1.0,1.0
+"Belajar_Kelompok, Olahraga",Kuliah,0.4357,1.0,1.0
+"Belajar_Kelompok, Perpustakaan",Kuliah,0.446,1.0,1.0
+Belajar_Kelompok,Kuliah,0.4959,1.0,1.0
+Kuliah,Belajar_Kelompok,0.4959,0.496,1.0
+"Nongkrong, Perpustakaan",Kuliah,0.1385,1.0,1.0
+"Nongkrong, Olahraga, Perpustakaan",Kuliah,0.1385,1.0,1.0
+"Olahraga, Perpustakaan",Kuliah,0.4365,1.0,1.0
+Kuliah,Perpustakaan,0.4967,0.497,1.0
+Perpustakaan,Kuliah,0.4967,1.0,1.0
+"Nongkrong, Olahraga",Kuliah,0.3411,1.0,1.0
+Kuliah,Nongkrong,0.5446,0.545,1.0
+Nongkrong,Kuliah,0.5446,1.0,1.0
+Kuliah,Olahraga,0.7364,0.736,1.0
+Olahraga,Kuliah,0.7364,1.0,1.0
+Nongkrong,Olahraga,0.3411,0.626,0.851
+Olahraga,Nongkrong,0.3411,0.463,0.851
+Nongkrong,"Kuliah, Olahraga",0.3411,0.626,0.851
+Olahraga,"Kuliah, Nongkrong",0.3411,0.463,0.851
+"Kuliah, Nongkrong",Olahraga,0.3411,0.626,0.851
+"Kuliah, Olahraga",Nongkrong,0.3411,0.463,0.851
+Kerja_PartTime,Olahraga,0.0884,0.598,0.812
+Kerja_PartTime,"Kuliah, Olahraga",0.0884,0.598,0.812
+"Kerja_PartTime, Kuliah",Olahraga,0.0884,0.598,0.812
